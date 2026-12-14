@@ -1,27 +1,38 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
+    <!-- Define a codificação de caracteres usada pela página. -->
     <meta charset="UTF-8">
+    <!-- Ajusta o layout à largura da tela do dispositivo. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Fontes externas usadas como alternativa visual ao projeto. -->
     <link href="https://fonts.cdnfonts.com/css/chalet" rel="stylesheet" />
+
+    <!-- Folhas de estilo carregadas em ordem: reset, layout, responsividade e fontes. -->
     <link rel="stylesheet" href="./src/css/reset.css">
     <link rel="stylesheet" href="./src/css/style.css">
     <link rel="stylesheet" href="./src/css/responsivo.css">
     <link rel="stylesheet" href="./src/css/fontes.css">
+
+    <!-- Ícone exibido na aba do navegador. -->
     <link rel="shortcut icon" href="./src/img/favicon.png" type="image/x-icon">
+
+    <!-- Importação adicional da fonte Chalet usada pela página. -->
     <link href="https://fonts.cdnfonts.com/css/chalet" rel="stylesheet" />
     <title> Landing Page - Projeto GTA V </title>
 </head>
 <body>
-    
+    <!-- Cabeçalho fixo na estrutura da página, com marcas e navegação. -->
     <header class="cabecalho">
-
+        <!-- Agrupa os logotipos da Rockstar Games e do GTA V. -->
         <div class="logo">
             <img src="./src/img/logo-rockstar.svg" alt="Logo Rockstar Games" />
             <hr />
             <img src="./src/img/logo-gta.svg" alt="Logo GTA V" />
         </div>
 
+        <!-- Navegação principal: links internos e acesso externo ao suporte. -->
         <nav>
             <ul class="menu">
                 <li>
@@ -31,19 +42,22 @@
                     <a href="#comprar">Comprar</a>
                 </li>
                 <li>
-                    <a href="https://support.rockstargames.com/categories/200013306" target="_blank">Suporte <img src="./src/img/icone-link.svg" alt="Icone de link de suporte" /></a>
+                    <!-- target="_blank" abre o suporte em outra aba. -->
+                    <a href="https://support.rockstargames.com/categories/200013306" target="_blank" rel="noopener noreferrer">Suporte <img src="./src/img/icone-link.svg" alt="Icone de link de suporte" /></a>
                 </li>
             </ul>
         </nav>
 
     </header>
 
+    <!-- Seção inicial com imagem de fundo e apresentação do jogo. -->
     <main class="home" id="home">
-
+        <!-- A imagem ocupa o fundo da seção; o contraste é aplicado pelo CSS. -->
         <img class="imagem-fundo" src="./src/img/bg-main.png" alt="Rapaz de moletom laranja ao lado de um carro esportivo amarelo" />
 
+        <!-- Conteúdo principal posicionado sobre a imagem. -->
         <div class="informacoes">
-
+            <!-- Logotipos das versões GTA V e GTA Online. -->
             <div class="lista-de-jogos">
                 <img src="./src/img/logo-gta-v.svg" alt="Logo GTA V" />
                 <img src="./src/img/logo-gta-online.svg" alt="Logo GTA Online" />
@@ -52,25 +66,30 @@
             <h1 class="titulo">Já disponível para Playstation 5 e Xbox Series X|S</h1>
             <p class="texto">Experimente o mundo de Los Santos com novas funcionalidades e melhorias em todos os aspectos do jogo.</p>
 
+            <!-- Link interno que leva o usuário para a seção de compra. -->
             <a class="btn-comprar" href="#comprar">Compre já</a>
 
         </div>
 
     </main>
 
+    <!-- Seção destinada à apresentação do produto e escolha da plataforma. -->
     <section class="compre-ja" id="comprar">
 
         <h2 class="titulo">Compre já</h2>
 
+        <!-- Cartão que reúne capa, descrição e opções de plataforma. -->
         <div class="cartao">
 
             <img class="capa-do-jogo" src="./src/img/gta5.jpg" alt="Capa do jogo GTA V" />
 
-            <div class="informacoes"> <!-- Informações do jogo -->
+            <!-- Informações textuais e plataformas compatíveis com o jogo. -->
+            <div class="informacoes">
 
                 <h3>Grand Theft Auto V</h3>
                 <p>Inclui <strong>modo história do GTA V</strong> e <strong>GTA Online</strong></p>
 
+                <!-- Lista de plataformas exibida como conteúdo informativo. -->
                 <ul class="plataformas">
 
                     <li>
@@ -93,9 +112,11 @@
 
             </div>
 
-            <button class="btn-plataforma"> <!-- Botão para selecionar a plataforma -->
+            <!-- Botão que controla a abertura da lista de plataformas pelo JavaScript. -->
+            <button class="btn-plataforma" type="button">
                 Selecione a plataforma
 
+                <!-- Lista interna que recebe a classe "ativo" ao clicar no botão. -->
                 <ul class="plataformas">
 
                     <li>
@@ -122,10 +143,11 @@
 
     </section>
 
-    <footer class="rodape-gtaV"> <!--Rodapé, final da página com informações sobre o site e seu desenvolvedor-->
+    <!-- Rodapé com créditos, direitos autorais e identificação do desenvolvedor. -->
+    <footer class="rodape-gtaV">
 
         <p>
-            Produzido e distribuído pela Rockstar Games. Todos os direitos reservados. Grand Theft Auto, GTA, Rockstar Games e o logotipo da Rockstar Games são marcas registradas da Take-Two Interactive Software, Inc. Todos os outros nomes de produtos, marcas e logotipos são marcas registradas de seus respectivos proprietários. As imagens do jogo são meramente ilustrativas.</br>
+            Produzido e distribuído pela Rockstar Games. Todos os direitos reservados. Grand Theft Auto, GTA, Rockstar Games e o logotipo da Rockstar Games são marcas registradas da Take-Two Interactive Software, Inc. Todos os outros nomes de produtos, marcas e logotipos são marcas registradas de seus respectivos proprietários. As imagens do jogo são meramente ilustrativas.<br>
 
             Produzido por Felipi Katayama no Curso Dev em Dobro - Projeto GTA V &copy; 2026.
             <img src="./src/img/logo-rockstar.svg" alt="Logo Rockstar">
@@ -133,6 +155,7 @@
 
     </footer>
 
+    <!-- Carrega a interação responsável por abrir e fechar a lista de plataformas. -->
     <script src="./src/js/scripts.js"></script>
 </body>
 </html>

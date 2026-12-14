@@ -1,4 +1,6 @@
+/* Ajustes para tablets e telas médias. */
 @media (max-width: 1024px){
+    /* Empilha o logotipo e o menu para aproveitar melhor a largura. */
     .cabecalho{
         justify-content: center;
         flex-direction: column;
@@ -6,70 +8,87 @@
         gap: 15px;
     }
 
+    /* Reduz o espaço clicável dos links no menu. */
     .cabecalho .menu li a{
         padding: 15px;
     }
 
+    /* Diminui o recuo do conteúdo sobre a imagem. */
     .home .informacoes{
         padding: 30px;
     }
 
+    /* Reduz os logotipos da seção inicial. */
     .home .informacoes img{
         max-width: 100px;
     }
 
+    /* Ajusta o tamanho do título para telas menores. */
     .home .informacoes .titulo{
         font-size: 40px;
     }
 
+    /* Aumenta a largura do cartão de compra. */
     .compre-ja .cartao{
         width: 70%;
     }
 
+    /* Reduz o tamanho do texto do rodapé. */
     .rodape-gtaV{
         text-align: center;
         font-size: 10px;
     }
 }
 
+/* Ajustes para celulares grandes e tablets menores. */
 @media (max-width: 768px){
+    /* Reduz o espaçamento externo da seção de compra. */
     .compre-ja{
         padding: 30px;
     }
 
+    /* Faz o cartão ocupar toda a largura disponível. */
     .compre-ja .cartao{
         padding: 80px 20px;
         width: 100%;
     }
 
+    /* Reduz o título do produto. */
     .compre-ja .informacoes h3{
         font-size: 35px;
     }
 
+    /* Empilha os logotipos das plataformas. */
     .compre-ja .informacoes .plataformas{
         flex-direction: column;
     }
 
+    /* Ajusta o botão de plataformas para telas menores. */
     .btn-plataforma{
         margin-top: 15px;
         padding: 15px;
     }
 
+    /* Faz o botão principal ocupar toda a largura disponível. */
     .btn-comprar{
         width: 100%;
     }
 
+    /* Mantém o rodapé legível em telas pequenas. */
     .rodape-gtaV{
         text-align: center;
         font-size: 10px;
     }
 }
 
+/* Ajustes específicos para celulares menores. */
 @media (max-width: 425px){
+    /* Torna o gradiente sobre a imagem mais uniforme em telas estreitas. */
     main::after{
         background: linear-gradient(90deg, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.4) 100%, transparent 65%);
     }
 
+    /* Impede que a capa ultrapasse a largura do cartão. */
     .compre-ja .cartao .capa-do-jogo{
         max-width: 80%;
     }

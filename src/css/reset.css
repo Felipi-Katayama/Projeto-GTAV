@@ -1,13 +1,16 @@
+/* Remove espaçamentos padrão aplicados pelos navegadores. */
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/* Remove os marcadores das listas usadas na navegação e nas plataformas. */
 ul{
     list-style: none;
 }
 
+/* Faz os links herdarem cor e remove o sublinhado padrão. */
 a{
     text-decoration: none;
     color: inherit;

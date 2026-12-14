@@ -1,24 +1,24 @@
 /*
+Objetivo: abrir e fechar a lista de plataformas quando o usuário clicar no botão.
 
-Objetivo 1 - Quando o usuário clicar no botão de seleção de plataformas deve abrir uma caixa com os botões de seleção de plataforma.
+Fluxo:
+1. Encontrar o botão responsável pela interação.
+2. Encontrar a lista que deve aparecer ou desaparecer.
+3. Ouvir o evento de clique no botão.
+4. Alternar a classe "ativo" na lista.
 
-    Passo 1 - pegar o botão de seleção de plataformas no JS pra poder verificar quando o usuário clicar em cima dele
-
-    Passo 2 - pegar o elemento do conteudo que precisa ser mostrado
-
-    Passo 3 - pegar o clique do usuario no js
-
-    Passo 4 - quando o usuário clicar, adicionar a classe ativo na listagem de plataformas dentro do botão pra que o conteúdo apareça
-
-
-Objetivo 2 - caso a lista de botões de plataformas já esteja aparecendo e o usuário clicar em cima do botão, o conteúdo deve ser escondido
-
-    Passo 1 - verificar se o botão já esta aberto, se sim, devemos remover a classe ativo pra que ele esconda o conteúdo novamente
+A classe "ativo" ativa as regras CSS que aumentam a altura e a transparência
+da lista. Quando ela é removida, o CSS retorna o elemento ao estado fechado.
 */
 
+// Seleciona o botão que abrirá a lista de plataformas.
 const botao = document.querySelector('.btn-plataforma');
+
+// Seleciona a lista que está dentro desse botão.
 const elementoPlataformas = document.querySelector(".btn-plataforma .plataformas");
 
+// Executa esta função sempre que o usuário clicar no botão.
 botao.addEventListener("click", () => {
-    elementoPlataformas.classList.toggle("ativo")
+    // Se "ativo" estiver presente, remove; caso contrário, adiciona.
+    elementoPlataformas.classList.toggle("ativo");
 });
